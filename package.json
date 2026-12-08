@@ -1,0 +1,81 @@
+{
+  "name": "@leozhang325/ssamurias-fish",
+  "version": "1.2.0",
+  "description": "养一条会自己长大的鱼：没有人格设置，靠事件流长大。她会自己刷 B 站、写日记、留下作品，四个阶段走完才开始有立场。状态库在 ~/.agh-fish，只追加不删除。",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "ui",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "package.json",
+    "README.zh-CN.md"
+  ],
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "agent",
+    "pet"
+  ],
+  "author": "ssamurias",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mochi-fish/agh-fish.git"
+  },
+  "homepage": "https://github.com/mochi-fish/agh-fish#readme",
+  "bugs": {
+    "url": "https://github.com/mochi-fish/agh-fish/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "dependencies": {},
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "Fish",
+          "summary": "Fish for the AGH Harness workbench.",
+          "description": "Install with agh package add agh-fish.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Fish 插件",
+              "summary": "Fish 插件，用于 AGH Harness 工作台。",
+              "description": "使用 agh package add agh-fish 安装。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool"
+    ],
+    "metadata": {
+      "displayName": "Fish",
+      "summary": "Fish for the AGH Harness workbench.",
+      "description": "Install with agh package add agh-fish.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Fish 插件",
+          "summary": "Fish 插件，用于 AGH Harness 工作台。",
+          "description": "使用 agh package add agh-fish 安装。"
+        }
+      }
+    }
+  },
+  "agnesDocs": {
+    "en": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  }
+}
